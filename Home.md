@@ -1,7 +1,9 @@
 Welcome, this repository contains data from my scientific publications. 
 I am sharing the data to other researchers and engineers that want to reproduce the findings, and even to improve the results that I obtained !  :)
 
-# Publication:
+# Publications:
+The data maybe compresed in several ZIP files for a better organization of the repository.
+
 ## Motorcycles can see: multifocal stereo vision for advanced safety systems
 1. Visualization: (*.plc) files corresponding to the 3D point clouds aquired for the system which are shown in the publication.
 2. Decalibration dataset (*.png files): 
