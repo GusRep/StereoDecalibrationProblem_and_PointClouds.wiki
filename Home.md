@@ -10,7 +10,7 @@ I am **sharing data** to other researchers and engineers that want **to reproduc
 # Data shared for Publication:
 
 ## Motorcycles can see: multifocal stereo vision for advanced safety systems
-1. Visualization: _(\*.pcd) files corresponding to the 3D point clouds aquired for the system which are shown in the publication. Three files named "testFirenze_\*.pcd".
+1. 3D reconstucted scenes: _(\*.pcd) files corresponding to the 3D point clouds aquired for the system which are shown in the publication. Three files named "testFirenze_\*.pcd".
 
 2. Decalibration dataset: (\*.png files):
  
