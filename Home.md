@@ -5,7 +5,7 @@ I am **sharing data** to other researchers and engineers that want **to reproduc
 
 **Note 1:** the data maybe compresed in several ZIP files for a better organization of the repository.
 
-**Note 2:** are you curious about other of my publications? a list is available [here](http://orcid.org/0000-0003-2160-9184) and an informal overview about the [robot motorcycle](https://github.com/GusRep/RC-Motorcycle-CAD-model/wiki), the [initial tests](https://github.com/GusRep/StereoExperiments/wiki) of custom-built stereo vision sensor, and the [satellite marker](https://github.com/GusRep/HeadingAngleDataset/wiki) technique.
+**Note 2:** are you curious about other of my publications? a list is available [here](http://orcid.org/0000-0003-2160-9184). For an informal overview, please check the Wikis of the [robot motorcycle](https://github.com/GusRep/RC-Motorcycle-CAD-model/wiki), the [initial 3D measurements](https://github.com/GusRep/StereoExperiments/wiki) of custom-built stereo vision sensor, and the [satellite marker](https://github.com/GusRep/HeadingAngleDataset/wiki) technique.
 
 # List of Publications:
 
