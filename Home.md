@@ -9,10 +9,11 @@ Note 2: if you are curious about other of my publications, a list is available [
 # List of Publications:
 
 ## Motorcycles can see: multifocal stereo vision for advanced safety systems
-1. Visualization: (\*.pcd) files corresponding to the 3D point clouds aquired for the system which are shown in the publication. Three files named "testFirenze_\*.pcd".
+1. Visualization: _(\*.pcd) files corresponding to the 3D point clouds aquired for the system which are shown in the publication. Three files named "testFirenze_\*.pcd".
 
-2. Decalibration dataset (\*.png files): 
-2.1. A set of 30 color stereo pairs (raw data) corresponding to the pre-crash sequence. Six files named "Original_crash_\*.zip.\*".
+2. Decalibration dataset: (\*.png files):
+ 
+_2.1. A set of 30 color stereo pairs (raw data) corresponding to the pre-crash sequence. Six files named "Original_crash_\*.zip.\*".
 
-__2.2. A set of 30 rectified stereo pairs (pre-rectification according to the static camera calibration) corresponding to the pre-crash sequence. Four files named "PreRect_crash_\*.zip.\*".
+_2.2. A set of 30 rectified stereo pairs (pre-rectification according to the static camera calibration) corresponding to the pre-crash sequence. Four files named "PreRect_crash_\*.zip.\*".
 
