@@ -4,7 +4,8 @@ I am **sharing data** to other researchers and engineers that want **to reproduc
 **To visualize the 3D point clouds** in your Android or iOS phone or tablet for free, you can download use the application called KiwiViewer: [www.kiwiviewer.org](http://www.kiwiviewer.org/)
 
 Note 1: the data maybe compresed in several ZIP files for a better organization of the repository.
-Note 2: if you are curious about other of my publications, a list is available [here](http://orcid.org/0000-0003-2160-9184)
+
+Note 2: are you curious about other of my publications? a list is available [here](http://orcid.org/0000-0003-2160-9184) and an informal overview about the [robot motorcycle](https://github.com/GusRep/RC-Motorcycle-CAD-model/wiki), the [initial tests](https://github.com/GusRep/StereoExperiments/wiki) of my stero vision sensor, and the [satellite marker](https://github.com/GusRep/HeadingAngleDataset/wiki) technique.
 
 # List of Publications:
 
