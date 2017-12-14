@@ -9,7 +9,7 @@ I am **sharing data** to other researchers and engineers that want **to reproduc
 
 # Data shared for Publication:
 
-## Motorcycles can see: multifocal stereo vision for advanced safety systems
+## Motorcycles that see: multifocal stereo vision sensor for advanced safety systems in tilting vehicles
 1. 3D reconstructed scenes: _(\*.pcd) files corresponding to the 3D point clouds acquired for the system which are shown in the publication. Three files named "testFirenze_\*.pcd".
 
 2. Decalibration dataset: (\*.png files):
@@ -18,3 +18,5 @@ I am **sharing data** to other researchers and engineers that want **to reproduc
 
  *  A set of 30 rectified stereo pairs (pre-rectification according to the static camera calibration) corresponding to the pre-crash sequence. Four files named "PreRect_crash_\*.zip.\*".
 
+
+## Enabling ADAS for tilting vehicles: remote sensing from a pedelec (TODO)
